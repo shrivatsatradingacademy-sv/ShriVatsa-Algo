@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Exclusive Elegant Dark Theme Palette */
+  --color-neutral-950: #050505;
+  --color-neutral-900: #0d0d0d;
+  --color-neutral-800: #1a1a1a;
+  
+  --color-amber-500: #D4AF37;
+  --color-amber-400: #e6c152;
+  --color-amber-600: #bfa02e;
+  --color-amber-500\/10: rgba(212, 175, 55, 0.1);
+  --color-amber-500\/20: rgba(212, 175, 55, 0.2);
+  --color-amber-500\/30: rgba(212, 175, 55, 0.3);
+  
+  --color-purple-500: #A855F7;
+  --color-purple-600: #8b31ea;
+  --color-purple-400: #c084fc;
+  --color-purple-500\/10: rgba(168, 85, 247, 0.1);
+  --color-purple-500\/20: rgba(168, 85, 247, 0.2);
+  --color-purple-500\/30: rgba(168, 85, 247, 0.3);
+
+  --color-gold: #D4AF37;
+}
+
+/* Custom system keyframe animations */
+@keyframes shine {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-shine {
+  animation: shine 1.6s ease-in-out infinite;
+}
+
+@keyframes wave {
+  0%, 100% { transform: scaleY(0.4); }
+  50% { transform: scaleY(1.4); }
+}
+
+.animate-wave {
+  animation: wave 1s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+/* Mobile screen simulator scroll utility rules */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom premium scroll theme inside viewports */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.4);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 158, 11, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.4);
+}
+
+/* High-fidelity fluid typography layouts */
+h1, h2, h3, h4, h5 {
+  letter-spacing: -0.025em;
+}
